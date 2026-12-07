@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f881909feba4fef4d9181254e858be1f, type: 3}
+  m_Name: Ficha_Condor
+  m_EditorClassIdentifier: Assembly-CSharp::AnimalInfo
+  nombreComun: "C\xF3ndor de California"
+  nombreCientifico: Gymnogyps californianus
+  habitat: "Monta\xF1as y ca\xF1ones \xB7 Baja California"
+  dieta: "Carro\xF1ero"
+  tamano: 2,49 a 3 metros
+  estado: 4
+  descripcion: "Es el ave terrestre m\xE1s grande de Norteam\xE9rica. Planea durante horas aprovechando corrientes de aire caliente en busca de animales muertos, por lo que cumple un papel clave limpiando los ecosistemas. Estuvo a punto de desaparecer: en los a\xF1os 80 quedaban tan pocos que se capturaron todos para reproducirlos en cautiverio. Hoy vuelve a volar libre en M\xE9xico y Estados Unidos."
+  datoCurioso: "En abril de 1987 se captur\xF3 al \xFAltimo c\xF3ndor silvestre: durante cinco a\xF1os no hubo ninguno volando libre."
+  fotoPrincipal: {fileID: 21300000, guid: c0a8b2039481c7c46bb508cfab6df0ad, type: 3}
+  fotosSecundarias:
+  - {fileID: 21300000, guid: 3d351951f72a45541a76da84995aeb90, type: 3}
+  - {fileID: 21300000, guid: 1164f65c97a4426429b9f0f8f44cae77, type: 3}
+  creditosFotos: "Barbara Ash/Shutterstock (v\xEDa A-Z Animals) \xB7 Eaglewatch.nl \xB7 Juan Vargas Velasco/Mongabay Latam"
+  sonido: {fileID: 0}
+  volumenSonido: 0.8
+  diapositivas:
+  - {fileID: 21300000, guid: ee9c9700c246ebd43ac250eda43032c9, type: 3}
+  - {fileID: 21300000, guid: 744ddf3e3683f0f43a8540214183db67, type: 3}
+  - {fileID: 21300000, guid: 47c0080a4ec938645947c7fd1c23daaa, type: 3}
+  - {fileID: 21300000, guid: 7f024d194e878684f82a89b6ce36f707, type: 3}
+  - {fileID: 21300000, guid: 3b57823d516a5fe4d9ae2f7338035243, type: 3}
+  colorAcento: {r: 0.70980394, g: 0.3372549, b: 0.16862746, a: 1}

@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f881909feba4fef4d9181254e858be1f, type: 3}
+  m_Name: Ficha_Tortuga
+  m_EditorClassIdentifier: Assembly-CSharp::AnimalInfo
+  nombreComun: Tortuga carey
+  nombreCientifico: Eretmochelys imbricata
+  habitat: Arrecifes de coral tropicales
+  dieta: Esponjas marinas
+  tamano: "Hasta 90 cm \xB7 75 kg"
+  estado: 4
+  descripcion: "Es una tortuga marina de tama\xF1o mediano que vive en los arrecifes de coral de los mares tropicales. Su cabeza estrecha termina en un pico afilado, parecido al de un halc\xF3n, que usa para sacar esponjas de las grietas del arrecife. Al comerse las esponjas evita que invadan a los corales, as\xED que ayuda a mantener sanos los arrecifes. Su caparaz\xF3n de placas superpuestas la convirti\xF3 en v\xEDctima de la caza durante siglos."
+  datoCurioso: "Su caparaz\xF3n se us\xF3 durante siglos para hacer peines, joyas y armazones de lentes: el famoso \"carey\". Su comercio legal termin\xF3 en 1993, pero el tr\xE1fico ilegal contin\xFAa."
+  fotoPrincipal: {fileID: 21300000, guid: 5ba5a323a7f3ed641b5c95a59e6c1f7c, type: 3}
+  fotosSecundarias:
+  - {fileID: 21300000, guid: 7005ceffadc573445aa7858764e91b61, type: 3}
+  - {fileID: 21300000, guid: 9386a63c877ebac48add602fd16137a1, type: 3}
+  creditosFotos: 
+  sonido: {fileID: 0}
+  volumenSonido: 0.8
+  diapositivas:
+  - {fileID: 21300000, guid: fe225621214a0094d8be3fa081220e30, type: 3}
+  - {fileID: 21300000, guid: 23eee0d4e6e2f574cadf845b726bca97, type: 3}
+  - {fileID: 21300000, guid: de9ac7e1f32554d4eb183700b43bb63d, type: 3}
+  - {fileID: 21300000, guid: 2fa1ae0db50f1fe428af23e1a939bd38, type: 3}
+  colorAcento: {r: 0.101960786, g: 0.49803922, b: 0.627451, a: 1}

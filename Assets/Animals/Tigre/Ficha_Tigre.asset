@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f881909feba4fef4d9181254e858be1f, type: 3}
+  m_Name: Ficha_Tigre
+  m_EditorClassIdentifier: Assembly-CSharp::AnimalInfo
+  nombreComun: Tigre de Sumatra
+  nombreCientifico: Panthera tigris sondaica
+  habitat: Selvas tropicales de Sumatra
+  dieta: "Carn\xEDvoro: jabal\xEDes, ciervos y tapires"
+  tamano: "Hasta 2.4 m \xB7 140 kg"
+  estado: 4
+  descripcion: "Es el tigre m\xE1s peque\xF1o del mundo y el \xFAltimo que sobrevive en las islas de Indonesia: sus parientes de Java y Bali ya se extinguieron. Vive \xFAnicamente en las selvas de la isla de Sumatra. Su pelaje es de un naranja m\xE1s oscuro y sus rayas est\xE1n m\xE1s juntas, lo que le ayuda a camuflarse en la vegetaci\xF3n densa. La tala de la selva y la caza ilegal lo tienen al borde de la extinci\xF3n."
+  datoCurioso: "Sumatra es el \xFAnico lugar del mundo donde tigres, rinocerontes, orangutanes y elefantes viven juntos en estado salvaje."
+  fotoPrincipal: {fileID: 5131412588280423356, guid: 59c7c9c549268c748946a208177fde03, type: 3}
+  fotosSecundarias:
+  - {fileID: 4840467629460121644, guid: 266ecc00512be6a4594d7e4ee4b4dc9b, type: 3}
+  - {fileID: -7428254254688018066, guid: ed957d04b3061fd45a151a85fb448a46, type: 3}
+  creditosFotos: 
+  sonido: {fileID: 0}
+  volumenSonido: 0.8
+  diapositivas: []
+  colorAcento: {r: 0.24313726, g: 0.41960785, b: 0.20784314, a: 1}
