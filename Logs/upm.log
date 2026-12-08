@@ -1,0 +1,55 @@
+[2026-12-08T10:04:11.243Z][INFO] Command-line: 'C:\\Program Files\\Unity\\Hub\\Editor\\6000.6.0f1\\Editor\\Data\\Resources\\PackageManager\\Server\\UnityPackageManager.exe' server -s 15520 --ipc-path Unity-Upm-15520 -l 2 --log-file C:\\Users\\kegui\\OneDrive\\Documentos\\MuseoP\\MuseoDeLoP/Logs/upm.log
+[2026-12-08T10:04:11.314Z][INFO] IPC server started (IPC path=Unity-Upm-15520).
+[2026-12-08T10:04:11.314Z][INFO] Hint: To connect to this UPM instance, launch Unity with the command-line parameter -upmIpcPath Upm-15520.
+[2026-12-08T10:04:16.865Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-08T10:04:17.358Z][INFO] project:list-packages --> 200 (493 ms)
+[2026-12-08T10:04:17.557Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-12-08T10:04:17.571Z][INFO] config:project:get-registries --> 200 (14 ms)
+[2026-12-08T10:04:17.607Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-08T10:04:18.608Z][INFO] project:list-packages --> 200 (1002 ms)
+[2026-12-08T10:04:28.567Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-08T10:04:28.650Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-08T10:04:28.823Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-08T10:04:29.109Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-08T10:04:29.376Z][INFO] project:list-packages --> 200 (809 ms)
+[2026-12-08T10:04:29.434Z][INFO] project:list-packages --> 200 (785 ms)
+[2026-12-08T10:04:29.508Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-12-08T10:04:29.533Z][INFO] config:project:get-registries --> 200 (25 ms)
+[2026-12-08T10:04:29.589Z][INFO] project:list-packages --> 200 (766 ms)
+[2026-12-08T10:04:29.682Z][INFO] project:list-packages --> 200 (573 ms)
+[2026-12-08T10:04:29.687Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-08T10:04:30.119Z][INFO] Downloading package [com.unity.package-manager.metadata-6000.6@0.0.112] from registry 'https://packages.unity.com'
+[2026-12-08T10:04:30.642Z][INFO] Finished downloading package [com.unity.package-manager.metadata-6000.6@0.0.112] from registry 'https://packages.unity.com' (size: 11.5 kB, time: 521ms)
+[2026-12-08T10:04:31.605Z][INFO] project:list-packages --> 200 (1918 ms)
+[2026-12-08T10:04:53.068Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-08T10:04:53.375Z][INFO] packages:get-packageinfo <-- Request received
+params: {
+  "packageId": "com.unity.collab-proxy"
+}
+[2026-12-08T10:04:53.499Z][INFO] packages:get-packageinfo --> 200 (125 ms)
+[2026-12-08T10:04:53.639Z][INFO] project:list-packages --> 200 (579 ms)
+[2026-12-08T10:05:04.874Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-08T10:05:06.021Z][INFO] project:list-packages --> 200 (1151 ms)
+[2026-12-08T12:00:39.761Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-08T12:00:40.057Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-08T12:00:41.770Z][INFO] project:list-packages --> 200 (2047 ms)
+[2026-12-08T12:00:41.771Z][INFO] project:list-packages --> 200 (1714 ms)
+[2026-12-08T14:00:11.792Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-08T14:00:12.101Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-12-08T14:00:13.553Z][INFO] project:list-packages --> 200 (1773 ms)
+[2026-12-08T14:00:13.555Z][INFO] project:list-packages --> 200 (1454 ms)

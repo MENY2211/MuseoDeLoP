@@ -1,0 +1,879 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-kegui" at "2026-12-08T11:02:46.6654395Z"
+Built from '6000.6/respin/6000.6.0f1-fa21a270ab12' branch; Version is '6000.6.0f1 (f7f8ed4d1e24) revision 16251117'; Using compiler version '194234433'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26300) CoreSingleLanguage' Language: 'es' Physical Memory: 7955 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-12-08T11:02:46Z
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 10936, path: "C:/Program Files/WindowsApps/UnityTechnologies.UnityHub_4.0.2.65535_x64__2vrhnee42bhxm/app/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.19.0+4cc3dda
+  Session Id:              2dd823aa43f04ea59e5ee56f0544aeec
+  Correlation Id:          cc097c0fcc476ae6e7012e9f0ddffed7
+  External correlation Id: 3297834551022620956
+  Machine Id:              fQoB40/ISFpbQUqb98UjK+cOy8E=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-kegui" (connect: 0.00s, validation: 0.01s, handshake: 0.13s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-kegui-notifications" at "2026-12-08T11:02:46.8000578Z"
+[Licensing::Module] Licensing Background thread has ended after 0.14s
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.6.0f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorkerHW2
+-projectPath
+C:/Users/kegui/OneDrive/Documentos/MuseoP/MuseoDeLoP
+-logFile
+Logs/AssetImportWorkerHW2.log
+-srvPort
+64566
+-parentPid
+15520
+-analyticsCloudUserId
+4674265490767
+-analyticsLocalProjectId
+2944b332d6638ee4d92a019fc4288717
+-editorAnalyticsEnabled
+1
+-cbmEditorLicense
+1589715d868c5782b7c8c122d15e02b75b811cb7
+-cbmMachineId
+fQoB40/ISFpbQUqb98UjK+cOy8E=
+-licensingIpc
+LicenseClient-kegui
+-noDiagnosticSwitchPersistentStore
+-job-worker-count
+5
+-background-job-worker-count
+8
+-asset-garbage-collectors
+1
+-force-d3d12
+-name
+AssetImport
+Successfully changed project path to: C:/Users/kegui/OneDrive/Documentos/MuseoP/MuseoDeLoP
+C:/Users/kegui/OneDrive/Documentos/MuseoP/MuseoDeLoP
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Player connection [3968]  Target information:
+
+Player connection [3968]  * "[IP] 192.168.1.74 [Port] 0 [Flags] 2 [Guid] 1485158201 [EditorId] 1485158201 [Version] 1048832 [Id] WindowsEditor(7,AZMO) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [3968] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [3968] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 5
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Library Redirect Path: Library/
+Initialising UDS system complete:
+  - System type: Client
+  - Resource namespace: 698da3a5f8eadf6dc5c848710cc0beb5
+  - Shared memory size: 2150629376
+  - Command buffer id: 1052576
+  - Command buffer size: 8192
+  - Hashmap size: 4194304
+  - Service connected: true
+  - Service working directory: Library/DataStore/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Refreshing native plugins compatible for Editor in 38.32 ms, found 4 plugins.
+Initialize engine version: 6000.6.0f1 (f7f8ed4d1e24)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=1048576, entitiesPerBlock=256, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.6.0f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/kegui/OneDrive/Documentos/MuseoP/MuseoDeLoP/Assets
+Forcing GfxDevice: Direct3D 12
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.1]
+    Renderer:        NVIDIA GeForce GTX 1650 (ID=0x1f9d)
+    Vendor:          NVIDIA
+    VRAM:            3935 MB
+    App VRAM Budget: 3344 MB
+    Driver:          32.0.16.1062
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.6.0f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.6.0f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.6.0f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.6.0f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56020
+CodeReloadManager initialized
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.0f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.007712 seconds.
+Native extension for WindowsStandalone target not found
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.680 seconds
+Domain Reload Profiling: 3335ms
+	BeginReloadAssembly (423ms)
+	RebuildCommonClasses (14ms)
+	RebuildNativeTypeToScriptingClass (34ms)
+	initialDomainReloadingComplete (282ms)
+	LoadAllAssembliesAndSetupDomain (901ms)
+		LoadAssemblies (411ms)
+		TypeCache.Refresh (605ms)
+			TypeCache.ScanAssembly (563ms)
+		AnalyzeDomain (3ms)
+	FinalizeReload (1682ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (6ms)
+			InitializePlatformSupportModulesInManaged (5ms)
+			BeforeProcessingInitializeOnLoad (238ms)
+			ProcessInitializeOnLoadAttributes (242ms)
+			ProcessInitializeOnLoadMethodAttributes (950ms)
+Initializing Unity extensions:
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 4674265490767-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Begin MonoManager ReloadAssembly
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 24.38 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Refreshing native plugins compatible for Editor in 5.42 ms, found 4 plugins.
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.812 seconds
+Domain Reload Profiling: 4752ms
+	BeginReloadAssembly (608ms)
+		DisableScriptedObjects (22ms)
+		CreateAndSetChildDomain (119ms)
+	RebuildCommonClasses (21ms)
+	RebuildNativeTypeToScriptingClass (35ms)
+	initialDomainReloadingComplete (235ms)
+	LoadAllAssembliesAndSetupDomain (2038ms)
+		LoadAssemblies (1246ms)
+		TypeCache.Refresh (497ms)
+			TypeCache.ScanAssembly (429ms)
+		AnalyzeDomain (194ms)
+			BuildScriptInfoCaches (173ms)
+			ResolveRequiredComponents (12ms)
+	FinalizeReload (1817ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (6ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (270ms)
+			ProcessInitializeOnLoadAttributes (593ms)
+			ProcessInitializeOnLoadMethodAttributes (201ms)
+			AfterProcessingInitializeOnLoad (25ms)
+			EditorAssembliesLoaded (4ms)
+		AwakeInstancesAfterBackupRestoration (14ms)
+AcceleratorClientConnectionCallback - disconnected - :0
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.05 seconds
+Refreshing native plugins compatible for Editor in 10.85 ms, found 4 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6899 unused Assets / (9.0 MB). Loaded Objects now: 7841.
+Memory consumption went from 353.2 MB to 344.2 MB.
+Total: 21.159900 ms (FindLiveObjects: 3.047800 ms CreateObjectMapping: 1.509600 ms MarkObjects: 9.991800 ms  DeleteObjects: 5.985600 ms)
+
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 22.68 ms, found 4 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 24 unused Assets / (3.0 MB). Loaded Objects now: 7841.
+Memory consumption went from 345.6 MB to 342.6 MB.
+Total: 99.713700 ms (FindLiveObjects: 3.447300 ms CreateObjectMapping: 1.840700 ms MarkObjects: 91.832000 ms  DeleteObjects: 1.552800 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T11:07:16.8175728Z
+  Time since last request: 15791.39599719999933 seconds.
+  importAddress: GUID: 83d462e4c778b1245aff3c8797c52911 - Path: Assets/Models/Naturaleza/Textures/fondo marino.png - Importer: PreviewImporter
+Importing 'GUID: 83d462e4c778b1245aff3c8797c52911 - Path: Assets/Models/Naturaleza/Textures/fondo marino.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 83d462e4c778b1245aff3c8797c52911' -> (Import Result ID: '65fcb2fa512d6e408d602c4c0901cb34') in 0.248 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4bb147c11795a6acd490f6fa98d5e8cb DependenciesID=f20aa7c00e7d018b06c42cb4b81d2418 StaticDependenciesID=b4d108a2dc69287d959ee85d829ba808 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T11:07:17.6306046Z
+  Time since last request: 0.5208083 seconds.
+  importAddress: GUID: 83d462e4c778b1245aff3c8797c52911 - Path: Assets/Models/Naturaleza/Textures/fondo marino.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 83d462e4c778b1245aff3c8797c52911 - Path: Assets/Models/Naturaleza/Textures/fondo marino.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 83d462e4c778b1245aff3c8797c52911' -> (Import Result ID: 'daf3dc4d7c17b4c34e7ba38d02392560') in 0.308 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7e8b03b66dc895a349ddb03db94bc5a9 DependenciesID=f27169629a03c29ced35c4e472a9fc18 StaticDependenciesID=f9fd6313186d91a6f02a223224d95006 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T11:08:15.7616745Z
+  Time since last request: 57.7968623 seconds.
+  importAddress: GUID: 2b9439ebcba4cd94da486be1577198f4 - Path: Assets/Materials/New Physics Material.physicMaterial - Importer: PreviewImporter
+Importing 'GUID: 2b9439ebcba4cd94da486be1577198f4 - Path: Assets/Materials/New Physics Material.physicMaterial - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 2b9439ebcba4cd94da486be1577198f4' -> (Import Result ID: 'bde5edd5915d9e2d144729f0df18138d') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=39acd1a299ada2e30617e6a7ff3c7d54 DependenciesID=e5e8f732c3f833ae9c9b1ae88c8c288b StaticDependenciesID=bd6820af4fcd3070c8cd2fe2d336b259 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T11:08:18.5336407Z
+  Time since last request: 2.7403392 seconds.
+  importAddress: GUID: 2b9439ebcba4cd94da486be1577198f4 - Path: Assets/Materials/New Physics Material.physicMaterial - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 2b9439ebcba4cd94da486be1577198f4 - Path: Assets/Materials/New Physics Material.physicMaterial - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 2b9439ebcba4cd94da486be1577198f4' -> (Import Result ID: 'e228e70dda7028f5f91371c64d2b6276') in 0.014 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a3baa4bc338c5ffc075754ecfdb4fe83 DependenciesID=3c04faef2ec799ab2437ea492a5dbff0 StaticDependenciesID=31ff71a6630f58bfd5087102394b2408 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T11:08:56.0837964Z
+  Time since last request: 37.5090085 seconds.
+  importAddress: GUID: d665c8a8b119b8a41a4b3c35c0272d6d - Path: Assets/Materials/sea floorNew Material.mat - Importer: PreviewImporter
+Importing 'GUID: d665c8a8b119b8a41a4b3c35c0272d6d - Path: Assets/Materials/sea floorNew Material.mat - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: d665c8a8b119b8a41a4b3c35c0272d6d' -> (Import Result ID: '7e649bbc9cdbdd46aaad0832b507ba32') in 1.166 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4bc023ccaae5d5d2db16ef2013674700 DependenciesID=40cdc186c3359e45c7c9909d260a5646 StaticDependenciesID=7131025a65eb265e734a2303a1c5e51c 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 8.01 ms, found 4 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 24 unused Assets / (2.9 MB). Loaded Objects now: 8000.
+Memory consumption went from 363.9 MB to 361.0 MB.
+Total: 508.322200 ms (FindLiveObjects: 8.635100 ms CreateObjectMapping: 2.683000 ms MarkObjects: 493.928800 ms  DeleteObjects: 1.485800 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T11:29:13.4868529Z
+  Time since last request: 1216.19971220000002 seconds.
+  importAddress: GUID: 83d462e4c778b1245aff3c8797c52911 - Path: Assets/Models/Naturaleza/Textures/fondo marino.png - Importer: PreviewImporter
+Importing 'GUID: 83d462e4c778b1245aff3c8797c52911 - Path: Assets/Models/Naturaleza/Textures/fondo marino.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 83d462e4c778b1245aff3c8797c52911' -> (Import Result ID: '567ce8c91240e45db303232cca263909') in 0.677 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8609152f3f5d500ee91426779515e696 DependenciesID=2955cd93afd94f4aeb65a44ae7696429 StaticDependenciesID=b2e05aec2c000d7c80d2b1bdba015e8a 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T11:29:17.855447Z
+  Time since last request: 3.6656869 seconds.
+  importAddress: GUID: 83d462e4c778b1245aff3c8797c52911 - Path: Assets/Models/Naturaleza/Textures/fondo marino.png - Importer: PreviewImporter
+Importing 'GUID: 83d462e4c778b1245aff3c8797c52911 - Path: Assets/Models/Naturaleza/Textures/fondo marino.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 83d462e4c778b1245aff3c8797c52911' -> (Import Result ID: 'b688e20a5ef814f9f5983974f0acdbdd') in 0.024 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8609152f3f5d500ee91426779515e696 DependenciesID=d6864cc9f89b7a405ad82cd253865ef1 StaticDependenciesID=473aefe6570847ef18d4ed248492f50f 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T11:29:18.835232Z
+  Time since last request: 0.9369337 seconds.
+  importAddress: GUID: 83d462e4c778b1245aff3c8797c52911 - Path: Assets/Models/Naturaleza/Textures/fondo marino.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 83d462e4c778b1245aff3c8797c52911 - Path: Assets/Models/Naturaleza/Textures/fondo marino.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 83d462e4c778b1245aff3c8797c52911' -> (Import Result ID: 'f60ebd519a6950222eca3ae0cf78b464') in 0.033 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3231c40d185644a2b4aa5d870436bfe6 DependenciesID=7a9cfc78d1741702f9486a0a48793958 StaticDependenciesID=d3781a743289856cf5bb44c391f0cae6 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T11:29:27.0200859Z
+  Time since last request: 8.1218196 seconds.
+  importAddress: GUID: 83d462e4c778b1245aff3c8797c52911 - Path: Assets/Models/Naturaleza/Textures/fondo marino.png - Importer: PreviewImporter
+Importing 'GUID: 83d462e4c778b1245aff3c8797c52911 - Path: Assets/Models/Naturaleza/Textures/fondo marino.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 83d462e4c778b1245aff3c8797c52911' -> (Import Result ID: 'cf8b305a068d71b6ee1e82fef356dbd7') in 0.015 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8594b86c57ea897af27ac2d3611d1c49 DependenciesID=d79cbeeb433c4896033b27eb9d4354af StaticDependenciesID=be949a620b6845baeeadc4352dab241f 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T11:29:27.9976547Z
+  Time since last request: 0.9457766 seconds.
+  importAddress: GUID: 83d462e4c778b1245aff3c8797c52911 - Path: Assets/Models/Naturaleza/Textures/fondo marino.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 83d462e4c778b1245aff3c8797c52911 - Path: Assets/Models/Naturaleza/Textures/fondo marino.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 83d462e4c778b1245aff3c8797c52911' -> (Import Result ID: 'bb337fd025fa12b4ecf6c0ff72d93b05') in 0.043 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d27e4a8c6838937cdc4be38517d29b99 DependenciesID=ee5c563ae0093b4457e294dbbcd59509 StaticDependenciesID=d61b3297a11a885888542583f7b732e9 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T11:29:33.6069835Z
+  Time since last request: 5.5302971 seconds.
+  importAddress: GUID: 83d462e4c778b1245aff3c8797c52911 - Path: Assets/Models/Naturaleza/Textures/fondo marino.png - Importer: PreviewImporter
+Importing 'GUID: 83d462e4c778b1245aff3c8797c52911 - Path: Assets/Models/Naturaleza/Textures/fondo marino.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 83d462e4c778b1245aff3c8797c52911' -> (Import Result ID: '887446114d9ed46c78127a7e916d9d78') in 0.024 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8594b86c57ea897af27ac2d3611d1c49 DependenciesID=c5c871beec5daafb9550d24cc5270e8e StaticDependenciesID=ea750c8f7328d1c69e3e116e879d8f11 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T11:29:34.5587033Z
+  Time since last request: 0.9076331 seconds.
+  importAddress: GUID: 83d462e4c778b1245aff3c8797c52911 - Path: Assets/Models/Naturaleza/Textures/fondo marino.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 83d462e4c778b1245aff3c8797c52911 - Path: Assets/Models/Naturaleza/Textures/fondo marino.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 83d462e4c778b1245aff3c8797c52911' -> (Import Result ID: '9c47c5c9a5136c8c261f0706615ed9ae') in 0.019 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c55c90019edfada1fc411a5f57e0b50f DependenciesID=edfa00746e7be96edd611574a4b96ac2 StaticDependenciesID=80051bcb61fede6cec9064c0babd3654 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T11:29:37.7682976Z
+  Time since last request: 3.1590727 seconds.
+  importAddress: GUID: 83d462e4c778b1245aff3c8797c52911 - Path: Assets/Models/Naturaleza/Textures/fondo marino.png - Importer: PreviewImporter
+Importing 'GUID: 83d462e4c778b1245aff3c8797c52911 - Path: Assets/Models/Naturaleza/Textures/fondo marino.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 83d462e4c778b1245aff3c8797c52911' -> (Import Result ID: '653ed399c839c0551dbfccdf805ba81a') in 0.019 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=aa21ec1c5e71f7b69839bae023a08125 DependenciesID=acb9c8ae8a989441d0a14f394f5f88cc StaticDependenciesID=ae6c81b66e33b899ed5014a7a249c225 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T11:29:38.7195651Z
+  Time since last request: 0.9025577 seconds.
+  importAddress: GUID: 83d462e4c778b1245aff3c8797c52911 - Path: Assets/Models/Naturaleza/Textures/fondo marino.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 83d462e4c778b1245aff3c8797c52911 - Path: Assets/Models/Naturaleza/Textures/fondo marino.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 83d462e4c778b1245aff3c8797c52911' -> (Import Result ID: 'ea812a5566047c8bcc06e4b957e1d4b6') in 0.013 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a7a5dd4e0df903fd8e0e3c1d9f323fa8 DependenciesID=ad2b3b3c2d8dd44d4b08b56d497f09a1 StaticDependenciesID=61e81c29e6289716e2cbadac56dd7b99 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T11:29:47.1274696Z
+  Time since last request: 8.376514 seconds.
+  importAddress: GUID: 83d462e4c778b1245aff3c8797c52911 - Path: Assets/Models/Naturaleza/Textures/fondo marino.png - Importer: PreviewImporter
+Importing 'GUID: 83d462e4c778b1245aff3c8797c52911 - Path: Assets/Models/Naturaleza/Textures/fondo marino.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 83d462e4c778b1245aff3c8797c52911' -> (Import Result ID: 'e2cefc06f0a7016f7adb42780713540a') in 0.016 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4bb147c11795a6acd490f6fa98d5e8cb DependenciesID=fcf3b664143a8b0419dca6ffa04aaa48 StaticDependenciesID=9d1094293f7ae3f473fbb0480689f388 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T11:29:48.1030014Z
+  Time since last request: 0.9385397 seconds.
+  importAddress: GUID: 83d462e4c778b1245aff3c8797c52911 - Path: Assets/Models/Naturaleza/Textures/fondo marino.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 83d462e4c778b1245aff3c8797c52911 - Path: Assets/Models/Naturaleza/Textures/fondo marino.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 83d462e4c778b1245aff3c8797c52911' -> (Import Result ID: 'e11a2741162b90c825cc7f0e1accde00') in 0.015 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=bed7020790c8b96bbf7d395f1be29455 DependenciesID=980ab4f56f15d55fca1dcef7fb3b0f1e StaticDependenciesID=4795965d9e0087694e8c76fdaae6c75b 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T11:32:20.9362332Z
+  Time since last request: 152.80002680000001 seconds.
+  importAddress: GUID: 4bd88aa9c47c2f541ae9ceba5e1b08a3 - Path: Assets/Models/Naturaleza/Textures/fondo marino 1.png - Importer: PreviewImporter
+Importing 'GUID: 4bd88aa9c47c2f541ae9ceba5e1b08a3 - Path: Assets/Models/Naturaleza/Textures/fondo marino 1.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 4bd88aa9c47c2f541ae9ceba5e1b08a3' -> (Import Result ID: 'c54663e72705d42c63847ab056b873d5') in 0.068 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c2193265ede4b650128e438f69112f72 DependenciesID=410bdb1d73a44a5e06c922756f715620 StaticDependenciesID=2c038b29d39e5f67d943fe037e5bd175 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T11:32:21.8206675Z
+  Time since last request: 0.7782567 seconds.
+  importAddress: GUID: 4bd88aa9c47c2f541ae9ceba5e1b08a3 - Path: Assets/Models/Naturaleza/Textures/fondo marino 1.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 4bd88aa9c47c2f541ae9ceba5e1b08a3 - Path: Assets/Models/Naturaleza/Textures/fondo marino 1.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 4bd88aa9c47c2f541ae9ceba5e1b08a3' -> (Import Result ID: '9185212caa7a2c0683fb9c6b893b00db') in 0.049 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d67d8907b72b1e475e6a03d9a04e31d9 DependenciesID=8c0fb06b01bd38126b2859c6fdcd2b22 StaticDependenciesID=e2d8ed4fbcf86536cacfe0acf810ad27 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T14:02:20.6424999Z
+  Time since last request: 8998.78173160000006 seconds.
+  importAddress: GUID: b19665083cfc33f479de98cf0110d30f - Path: Assets/Models/Naturaleza/Models/STL format - Importer: PreviewImporter
+Importing 'GUID: b19665083cfc33f479de98cf0110d30f - Path: Assets/Models/Naturaleza/Models/STL format - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b19665083cfc33f479de98cf0110d30f' -> (Import Result ID: '17a2fcdddf5b7001f6e8e91c7171ad26') in 0.694 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5121d02cffb71bce2c3283df7f0d90bd DependenciesID=15dbc4436bd79626bf4049dc236082f5 StaticDependenciesID=9dd76954dab9e5fa2cee795c7121fa63 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T14:02:26.773726Z
+  Time since last request: 5.1143113 seconds.
+  importAddress: GUID: 8b5bbdb2864b51c4ca43bcf5b4bd0528 - Path: Assets/Models/Naturaleza/Models/STL format/bridge_center_wood.stl - Importer: PreviewImporter
+Importing 'GUID: 8b5bbdb2864b51c4ca43bcf5b4bd0528 - Path: Assets/Models/Naturaleza/Models/STL format/bridge_center_wood.stl - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 8b5bbdb2864b51c4ca43bcf5b4bd0528' -> (Import Result ID: 'e58d5c00d4fb05a6393853c03e369e80') in 0.061 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6929857c1eb371d3b9b96d5e6d4cbc70 DependenciesID=3c6499918a6d294dc26fb4a404d7d0c7 StaticDependenciesID=5e9e0f5c2a5091c47da00834b4f0bf62 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T14:02:38.0620722Z
+  Time since last request: 11.1892723 seconds.
+  importAddress: GUID: f84d9fd9b8e736243b350b441158a720 - Path: Assets/Models/Naturaleza/Models/DAE format - Importer: PreviewImporter
+Importing 'GUID: f84d9fd9b8e736243b350b441158a720 - Path: Assets/Models/Naturaleza/Models/DAE format - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f84d9fd9b8e736243b350b441158a720' -> (Import Result ID: '056b0bbcd8ace338a3582de02e506118') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5fd9d817575f94c075b1170ed7800b25 DependenciesID=5904300fa44cb8a96ced996a4da94668 StaticDependenciesID=9ed3ffd9dc3c7cdac0cb0fa6472137b0 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T14:02:38.5668639Z
+  Time since last request: 0.4712889 seconds.
+  importAddress: GUID: 87d5dc6d57fbe414586b89d2339f1278 - Path: Assets/Models/Naturaleza/Models/DAE format/bed.dae - Importer: PreviewImporter
+Importing 'GUID: 87d5dc6d57fbe414586b89d2339f1278 - Path: Assets/Models/Naturaleza/Models/DAE format/bed.dae - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 87d5dc6d57fbe414586b89d2339f1278' -> (Import Result ID: '5dbc7fead8aa427176ff5403180bf556') in 2.244 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a088e59c2cd53478f5da643975128505 DependenciesID=ebe95ad390827097fb7ac3ba9d66c66b StaticDependenciesID=555b27d872a7ece4638337fcba338d47 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T14:02:40.8491359Z
+  Time since last request: 0.0067789 seconds.
+  importAddress: GUID: 744e17af6cd26ad4786324d1e47c9306 - Path: Assets/Models/Naturaleza/Models/DAE format/cliff_corner_stone.dae - Importer: PreviewImporter
+Importing 'GUID: 744e17af6cd26ad4786324d1e47c9306 - Path: Assets/Models/Naturaleza/Models/DAE format/cliff_corner_stone.dae - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 744e17af6cd26ad4786324d1e47c9306' -> (Import Result ID: '04eb4c2b9d955767abbebe77ef00bd0c') in 0.072 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=cc614c59cd3ee7295f7a7f1324298364 DependenciesID=40aa24e0917293421cef2450fc87ca59 StaticDependenciesID=85b8f04cb80987b907142f914d39580b 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 8
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T14:02:40.9596582Z
+  Time since last request: 0.0069559 seconds.
+  importAddress: GUID: ac0e96226bd15854d9762fcbad2a5e9d - Path: Assets/Models/Naturaleza/Models/DAE format/bridge_side_stoneRound.dae - Importer: PreviewImporter
+Importing 'GUID: ac0e96226bd15854d9762fcbad2a5e9d - Path: Assets/Models/Naturaleza/Models/DAE format/bridge_side_stoneRound.dae - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: ac0e96226bd15854d9762fcbad2a5e9d' -> (Import Result ID: 'fc38647c4f69f5334b8b0579fb667a6e') in 0.100 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e76392db6f57a0f7645457b4b4be80cb DependenciesID=52e3190331d4b882100c3c80e35e484f StaticDependenciesID=8616f0b8ca0c2cf1e4ab90f69392b1ac 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 9
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T14:02:41.0972797Z
+  Time since last request: 0.0112659 seconds.
+  importAddress: GUID: 10cddea8d692db049bc680e0e31c5a28 - Path: Assets/Models/Naturaleza/Models/DAE format/cliff_blockSlopeWalls_rock.dae - Importer: PreviewImporter
+Importing 'GUID: 10cddea8d692db049bc680e0e31c5a28 - Path: Assets/Models/Naturaleza/Models/DAE format/cliff_blockSlopeWalls_rock.dae - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 10cddea8d692db049bc680e0e31c5a28' -> (Import Result ID: 'f04f6b4fb14b622b21f0410abd5e8f58') in 0.091 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=80cdb89ace2529cb168986ffdbaeb2ad DependenciesID=0b0d3070c76264edfe58ad7fa6224500 StaticDependenciesID=6c5a269ca0e26d8a0bec29dcb4e54abd 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 9
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T14:02:41.2262842Z
+  Time since last request: 0.0105995 seconds.
+  importAddress: GUID: 21ff32a6fbe1e484e8a2ab301310cd73 - Path: Assets/Models/Naturaleza/Models/DAE format/cliff_blockSlopeHalfWalls_rock.dae - Importer: PreviewImporter
+Importing 'GUID: 21ff32a6fbe1e484e8a2ab301310cd73 - Path: Assets/Models/Naturaleza/Models/DAE format/cliff_blockSlopeHalfWalls_rock.dae - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 21ff32a6fbe1e484e8a2ab301310cd73' -> (Import Result ID: '3fe1c60af2a7f7473975a063d2bd854b') in 0.086 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4746810536348ea8e4c6cb5fed7806d6 DependenciesID=3cb73f343ee66e97302c7cc4ba31b783 StaticDependenciesID=3804484be5c1c6de7cd8533b897d6375 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 9
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T14:02:41.3500761Z
+  Time since last request: 0.0099817 seconds.
+  importAddress: GUID: f551f4cd84dc34245a7b8bd73c4a0592 - Path: Assets/Models/Naturaleza/Models/DAE format/bridge_side_woodRound.dae - Importer: PreviewImporter
+Importing 'GUID: f551f4cd84dc34245a7b8bd73c4a0592 - Path: Assets/Models/Naturaleza/Models/DAE format/bridge_side_woodRound.dae - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f551f4cd84dc34245a7b8bd73c4a0592' -> (Import Result ID: '58a7a7fa4343465f7e83acff1ef29232') in 0.111 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a766213342ceb8e7f58c230a326b561c DependenciesID=dead2f9347506feb1da435974f5f35d6 StaticDependenciesID=f75801627780da2785cb29c22cef2685 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 11
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T14:02:41.4988463Z
+  Time since last request: 0.0105627 seconds.
+  importAddress: GUID: be8a50b20cad7b84cbda0cb6838358a8 - Path: Assets/Models/Naturaleza/Models/DAE format/campfire_stones.dae - Importer: PreviewImporter
+Importing 'GUID: be8a50b20cad7b84cbda0cb6838358a8 - Path: Assets/Models/Naturaleza/Models/DAE format/campfire_stones.dae - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: be8a50b20cad7b84cbda0cb6838358a8' -> (Import Result ID: '9ac56832a426fe2ee3fb37da5069f31d') in 0.059 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c750e8c7de77e5529e4306f88c9ee8e1 DependenciesID=efda6c0e455688c59510aa4f0a313c0d StaticDependenciesID=4623c16f121aa095505e4b10b2a3e09b 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 8
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T14:02:41.5952654Z
+  Time since last request: 0.0074036 seconds.
+  importAddress: GUID: e2475aa6229df214596697849f0ff774 - Path: Assets/Models/Naturaleza/Models/DAE format/cliff_blockQuarter_stone.dae - Importer: PreviewImporter
+Importing 'GUID: e2475aa6229df214596697849f0ff774 - Path: Assets/Models/Naturaleza/Models/DAE format/cliff_blockQuarter_stone.dae - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: e2475aa6229df214596697849f0ff774' -> (Import Result ID: '7e511da44305baf4e892292fffb1b2f2') in 0.072 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=35f5b3b1dd091421b260162adecec66d DependenciesID=bdd02ecd896ccbb4274c76d257ea0521 StaticDependenciesID=1245fb7bef51b69caaced7845b167e0e 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 9
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T14:02:41.706022Z
+  Time since last request: 0.0074129 seconds.
+  importAddress: GUID: 6326f76da8ed10b43ba86e4f9822548a - Path: Assets/Models/Naturaleza/Models/DAE format/campfire_bricks.dae - Importer: PreviewImporter
+Importing 'GUID: 6326f76da8ed10b43ba86e4f9822548a - Path: Assets/Models/Naturaleza/Models/DAE format/campfire_bricks.dae - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 6326f76da8ed10b43ba86e4f9822548a' -> (Import Result ID: '994fa988ad94b0e3497071880c6308e2') in 0.040 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7cd55ee2f619c79a9802bd048b12453f DependenciesID=16b56a1aa2d2e80c99317a64821ff3e3 StaticDependenciesID=bc9c4a2bfed2bf8a14c38383cfe50ebe 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 8
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T14:02:41.7772478Z
+  Time since last request: 0.0067976 seconds.
+  importAddress: GUID: 0aa507440e3bac049b512929c66c91cd - Path: Assets/Models/Naturaleza/Models/DAE format/cliff_blockHalf_stone.dae - Importer: PreviewImporter
+Importing 'GUID: 0aa507440e3bac049b512929c66c91cd - Path: Assets/Models/Naturaleza/Models/DAE format/cliff_blockHalf_stone.dae - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 0aa507440e3bac049b512929c66c91cd' -> (Import Result ID: 'c733c5116e8c0ee4ef601ff4d6aa1a47') in 0.061 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c43958a1cfd26e49f2bfa3fc0992dc7c DependenciesID=b10606048eb24a065d8cbab433a40a54 StaticDependenciesID=de7c4a7b66d245ddbab575685f7c4ff1 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 9
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T14:02:41.8646218Z
+  Time since last request: 0.0057494 seconds.
+  importAddress: GUID: 290cf405f7b77c849813e8d2a427e41b - Path: Assets/Models/Naturaleza/Models/DAE format/cliff_blockCave_stone.dae - Importer: PreviewImporter
+Importing 'GUID: 290cf405f7b77c849813e8d2a427e41b - Path: Assets/Models/Naturaleza/Models/DAE format/cliff_blockCave_stone.dae - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 290cf405f7b77c849813e8d2a427e41b' -> (Import Result ID: 'c43f4264a17b77fabb5990e60abb2363') in 0.057 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9f5ffdbf1105a8e55af94c46a55e5a99 DependenciesID=28cfe66cd1313df150322d749ef7b99c StaticDependenciesID=62da8ec48b392430cc9475689b0f29c5 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 9
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T14:02:41.9445446Z
+  Time since last request: 0.0060361 seconds.
+  importAddress: GUID: bc7e0c8f78d6d0b4ca291ec907b63e29 - Path: Assets/Models/Naturaleza/Models/DAE format/bridge_stone.dae - Importer: PreviewImporter
+Importing 'GUID: bc7e0c8f78d6d0b4ca291ec907b63e29 - Path: Assets/Models/Naturaleza/Models/DAE format/bridge_stone.dae - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: bc7e0c8f78d6d0b4ca291ec907b63e29' -> (Import Result ID: '741c6f3e0bdff4c9d417363db3ef0049') in 0.045 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4b3297edcc2eb7a2dd42a838d5a30013 DependenciesID=6a826d8fa17f9c53c7f750b8610337aa StaticDependenciesID=e97aa86200991b63a8513d24817fd2ed 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 9
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T14:02:42.0167637Z
+  Time since last request: 0.0056072 seconds.
+  importAddress: GUID: adcf359b61c6bbd40bc74bd6d9536e59 - Path: Assets/Models/Naturaleza/Models/DAE format/bridge_stoneNarrow.dae - Importer: PreviewImporter
+Importing 'GUID: adcf359b61c6bbd40bc74bd6d9536e59 - Path: Assets/Models/Naturaleza/Models/DAE format/bridge_stoneNarrow.dae - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: adcf359b61c6bbd40bc74bd6d9536e59' -> (Import Result ID: 'f7cc9088a74c860af5818b79f2083632') in 0.048 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=299417972397bb74f8cf5ce867981ad3 DependenciesID=4087d407583ad921c573067f7ef636a9 StaticDependenciesID=9192b21b11b6b5cb5e3b95d6b65f51f1 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 9
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T14:02:42.0991534Z
+  Time since last request: 0.0093354 seconds.
+  importAddress: GUID: a8fca114c3544504ea45ef4c4b482eaa - Path: Assets/Models/Naturaleza/Models/DAE format/cliff_cave_rock.dae - Importer: PreviewImporter
+Importing 'GUID: a8fca114c3544504ea45ef4c4b482eaa - Path: Assets/Models/Naturaleza/Models/DAE format/cliff_cave_rock.dae - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: a8fca114c3544504ea45ef4c4b482eaa' -> (Import Result ID: '9f4d72c72e09baa67f2edef6b4b96ded') in 0.037 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7e273c102ec49561eb97d4bb47c5e414 DependenciesID=ba0c883ae3756ec4982e5353c4a7c8a0 StaticDependenciesID=f15e6c93af25255a7ced56db53e4d230 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 8
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T14:02:42.1628032Z
+  Time since last request: 0.0045306 seconds.
+  importAddress: GUID: 2c2b8da16b880b644b04736c0cbcecf2 - Path: Assets/Models/Naturaleza/Models/DAE format/bridge_woodRound.dae - Importer: PreviewImporter
+Importing 'GUID: 2c2b8da16b880b644b04736c0cbcecf2 - Path: Assets/Models/Naturaleza/Models/DAE format/bridge_woodRound.dae - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 2c2b8da16b880b644b04736c0cbcecf2' -> (Import Result ID: '60bac8a11a6cbf942111754cdc31c156') in 0.077 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=744db25058a88ef0c02d50ada5c9a4c6 DependenciesID=2d22397e8b2596154e2060764ec5270a StaticDependenciesID=dcd1eb162dc9cb3a1bd79213505c287f 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 11
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T14:02:42.2675844Z
+  Time since last request: 0.006073 seconds.
+  importAddress: GUID: 1a7625e339842c24cb0cd6cfd3285946 - Path: Assets/Models/Naturaleza/Models/DAE format/cliff_blockSlopeHalfWalls_stone.dae - Importer: PreviewImporter
+Importing 'GUID: 1a7625e339842c24cb0cd6cfd3285946 - Path: Assets/Models/Naturaleza/Models/DAE format/cliff_blockSlopeHalfWalls_stone.dae - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 1a7625e339842c24cb0cd6cfd3285946' -> (Import Result ID: '72918a71d1ba23860f64b6ea54754983') in 0.053 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3324c59e4192e8504f088746798536f1 DependenciesID=474756537632660ed5aa0c523c901e6a StaticDependenciesID=9bb5b879e1c7b7181c9df87b51671af0 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 9
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T14:02:42.3514059Z
+  Time since last request: 0.0091492 seconds.
+  importAddress: GUID: 9f63bbc167078084fb962f1649387c0b - Path: Assets/Models/Naturaleza/Models/DAE format/canoe_paddle.dae - Importer: PreviewImporter
+Importing 'GUID: 9f63bbc167078084fb962f1649387c0b - Path: Assets/Models/Naturaleza/Models/DAE format/canoe_paddle.dae - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 9f63bbc167078084fb962f1649387c0b' -> (Import Result ID: '8f1c0262800ff170d9932dfeb8e606fd') in 0.057 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=db888eb80fa32d7012c789524eab10bf DependenciesID=611c7dcf57b0a2369be5c49432ca7170 StaticDependenciesID=87763d35411d6e8e7f96841a06addc58 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 8
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T14:02:42.4326822Z
+  Time since last request: 0.0046377 seconds.
+  importAddress: GUID: 3d0ad42999f056d4484315dc44c58ed5 - Path: Assets/Models/Naturaleza/Models/DAE format/cliff_blockHalf_rock.dae - Importer: PreviewImporter
+Importing 'GUID: 3d0ad42999f056d4484315dc44c58ed5 - Path: Assets/Models/Naturaleza/Models/DAE format/cliff_blockHalf_rock.dae - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 3d0ad42999f056d4484315dc44c58ed5' -> (Import Result ID: 'b16a6e14fdb3925ac0cb518eb5ced5bb') in 0.050 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5fb774d923fd6931f76166a16b358d19 DependenciesID=20239bf9f5af4a886f3a8083ff1f5d4a StaticDependenciesID=30b9d12f7552c5d8a2c1072269144c7e 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 9
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T14:02:42.5076245Z
+  Time since last request: 0.0029293 seconds.
+  importAddress: GUID: 06183044bb6900c4f8d2f62bcf20134a - Path: Assets/Models/Naturaleza/Models/DAE format/bridge_side_wood.dae - Importer: PreviewImporter
+Importing 'GUID: 06183044bb6900c4f8d2f62bcf20134a - Path: Assets/Models/Naturaleza/Models/DAE format/bridge_side_wood.dae - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 06183044bb6900c4f8d2f62bcf20134a' -> (Import Result ID: 'ec2c7cc14d44ad85a170a5579823cdbe') in 0.072 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3d08a79e1950ac589c5f51eb15cabe38 DependenciesID=d033a3c185231c980cd298a4e1658710 StaticDependenciesID=ef2ca0bc7b28fad9650548a1d442a701 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T14:02:42.6053331Z
+  Time since last request: 0.0051469 seconds.
+  importAddress: GUID: 0012040b27ef241439c83c93e8eee615 - Path: Assets/Models/Naturaleza/Models/FBX format/bridge_center_woodRound.fbx - Importer: PreviewImporter
+Importing 'GUID: 0012040b27ef241439c83c93e8eee615 - Path: Assets/Models/Naturaleza/Models/FBX format/bridge_center_woodRound.fbx - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 0012040b27ef241439c83c93e8eee615' -> (Import Result ID: '055e8d95a665b7b348e75a0f2e8f859a') in 0.141 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6f559d9de23e5c7daca8ec6a976c2421 DependenciesID=4ebda3d97be282e5b88a6368e429168a StaticDependenciesID=081cc4e21ee6284e0daab92a0d8cbb3c 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T14:02:42.7765556Z
+  Time since last request: 0.0084335 seconds.
+  importAddress: GUID: 6233e4148cc73b64cb0e1e1ea070862d - Path: Assets/Models/Naturaleza/Models/FBX format/cliff_blockSlope_rock.fbx - Importer: PreviewImporter
+Importing 'GUID: 6233e4148cc73b64cb0e1e1ea070862d - Path: Assets/Models/Naturaleza/Models/FBX format/cliff_blockSlope_rock.fbx - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 6233e4148cc73b64cb0e1e1ea070862d' -> (Import Result ID: 'af82ce6c59aead101e2b942f573393bc') in 0.087 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3519dfdff3689404b70b713c5361a19d DependenciesID=532638523fe94b2a86424c44b6ed5eba StaticDependenciesID=d159ee21bd3e520cccaa8269d84a5e4f 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T14:02:42.892724Z
+  Time since last request: 0.0048954 seconds.
+  importAddress: GUID: 3c592926375f05f449d5e74ba8e04e51 - Path: Assets/Models/Naturaleza/Models/FBX format/cliff_blockCave_stone.fbx - Importer: PreviewImporter
+Importing 'GUID: 3c592926375f05f449d5e74ba8e04e51 - Path: Assets/Models/Naturaleza/Models/FBX format/cliff_blockCave_stone.fbx - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 3c592926375f05f449d5e74ba8e04e51' -> (Import Result ID: '27b143f7374d05536b03bca6fe3fc643') in 0.074 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=097bd767cf1c1034d4e3b922601aaf7f DependenciesID=834bb09c5821a1feed2c748a65edc984 StaticDependenciesID=f3cc01e9536a6365b8673c558265c309 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T14:02:42.9966256Z
+  Time since last request: 0.0024768 seconds.
+  importAddress: GUID: f364692a69645ed4a9f66f494f4b9578 - Path: Assets/Models/Naturaleza/Models/FBX format/cliff_cave_stone.fbx - Importer: PreviewImporter
+Importing 'GUID: f364692a69645ed4a9f66f494f4b9578 - Path: Assets/Models/Naturaleza/Models/FBX format/cliff_cave_stone.fbx - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f364692a69645ed4a9f66f494f4b9578' -> (Import Result ID: 'b43e21f7ed220f882e3800a8b1696d3a') in 0.063 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ad6c8219fa58d80aaf3dd803f363045d DependenciesID=64291eb50e92cfa3683d2f692cc47919 StaticDependenciesID=f4a08ffef19eadf17a3a267543c49066 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 9
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T14:02:43.097763Z
+  Time since last request: 0.0092458 seconds.
+  importAddress: GUID: 1231257b33331e349881816e4bee1757 - Path: Assets/Models/Naturaleza/Models/FBX format/cliff_block_rock.fbx - Importer: PreviewImporter
+Importing 'GUID: 1231257b33331e349881816e4bee1757 - Path: Assets/Models/Naturaleza/Models/FBX format/cliff_block_rock.fbx - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 1231257b33331e349881816e4bee1757' -> (Import Result ID: '53f840094be02e135dce3aa7cf9bdc38') in 0.070 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=20d7630666377c3d13e4443fbd0e158b DependenciesID=d8788341069b7471206daf10992fb1d7 StaticDependenciesID=2102457741f5604df6112a4f113c686e 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T14:02:43.1958937Z
+  Time since last request: 0.0041037 seconds.
+  importAddress: GUID: 948c12641d085ac46b0c8fcb37bf262a - Path: Assets/Models/Naturaleza/Models/FBX format/cliff_blockDiagonal_stone.fbx - Importer: PreviewImporter
+Importing 'GUID: 948c12641d085ac46b0c8fcb37bf262a - Path: Assets/Models/Naturaleza/Models/FBX format/cliff_blockDiagonal_stone.fbx - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 948c12641d085ac46b0c8fcb37bf262a' -> (Import Result ID: 'd4771089150e5864e21f5c25565c1d96') in 0.068 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=42c2209ab10b326a194fa82eacc7dedc DependenciesID=5d799f5f7579215517c3288ab6be23fe StaticDependenciesID=4d6aaac8582190835cd3d5fec64049b2 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T14:02:43.2915032Z
+  Time since last request: 0.0050595 seconds.
+  importAddress: GUID: 4bad1fe42bff65c4185399545fb0e1ff - Path: Assets/Models/Naturaleza/Models/FBX format/bridge_center_stoneRound.fbx - Importer: PreviewImporter
+Importing 'GUID: 4bad1fe42bff65c4185399545fb0e1ff - Path: Assets/Models/Naturaleza/Models/FBX format/bridge_center_stoneRound.fbx - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 4bad1fe42bff65c4185399545fb0e1ff' -> (Import Result ID: '0f75d6af6b7298964d2ff374a12a39cc') in 0.086 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=729b5e9befacde90b0f8590dc7dc7d8e DependenciesID=d68a26a826bfceddd0b8f8a478a64757 StaticDependenciesID=339ab785d2345dce5eb9293a0bef4c7c 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T14:02:43.4070384Z
+  Time since last request: 0.0043568 seconds.
+  importAddress: GUID: 5b1c4f216169fb04f9715ef27f53ac1a - Path: Assets/Models/Naturaleza/Models/FBX format/cliff_blockDiagonal_rock.fbx - Importer: PreviewImporter
+Importing 'GUID: 5b1c4f216169fb04f9715ef27f53ac1a - Path: Assets/Models/Naturaleza/Models/FBX format/cliff_blockDiagonal_rock.fbx - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 5b1c4f216169fb04f9715ef27f53ac1a' -> (Import Result ID: 'fbd4f3bcfc5d95328be9bbadad1ed2ea') in 0.060 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d0b4c3ef5560e683d4ff2fe88c7f706c DependenciesID=2adcf621fcda7ac9f91c31c42bc7a848 StaticDependenciesID=4bea876312b018ca6e47dd025bde598b 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T14:02:43.4961784Z
+  Time since last request: 0.0057302 seconds.
+  importAddress: GUID: 56128c8ed2af12648a77f1bb197c8021 - Path: Assets/Models/Naturaleza/Models/FBX format/canoe_paddle.fbx - Importer: PreviewImporter
+Importing 'GUID: 56128c8ed2af12648a77f1bb197c8021 - Path: Assets/Models/Naturaleza/Models/FBX format/canoe_paddle.fbx - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 56128c8ed2af12648a77f1bb197c8021' -> (Import Result ID: '7d669e229f68eccc14f2f3de96052a9c') in 0.045 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=fb7e41fc20e4034c18d7a2cfaa2a10c0 DependenciesID=e89888a34ff24b6e567eab38bd3019e6 StaticDependenciesID=b6238cd40ee0a6f17b4ae5d49abef614 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 9
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T14:02:43.5677082Z
+  Time since last request: 0.0045717 seconds.
+  importAddress: GUID: b6ee53e16e6f6f940849f0677259d42e - Path: Assets/Models/Naturaleza/Models/FBX format/cliff_blockCave_rock.fbx - Importer: PreviewImporter
+Importing 'GUID: b6ee53e16e6f6f940849f0677259d42e - Path: Assets/Models/Naturaleza/Models/FBX format/cliff_blockCave_rock.fbx - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b6ee53e16e6f6f940849f0677259d42e' -> (Import Result ID: '4d9b7b3e61bcad3030c163faaa00fd9a') in 0.071 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b2fd70d99792981dba8fc443a6a4d0c2 DependenciesID=d794b5e1409baa63ca41bc656a877e00 StaticDependenciesID=006e5dd403980a324d856426c8d46efa 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T14:02:43.6673473Z
+  Time since last request: 0.0043862 seconds.
+  importAddress: GUID: 9edbc4369c3e9d24dba8a1689d2bf7be - Path: Assets/Models/Naturaleza/Models/FBX format/bridge_center_stone.fbx - Importer: PreviewImporter
+Importing 'GUID: 9edbc4369c3e9d24dba8a1689d2bf7be - Path: Assets/Models/Naturaleza/Models/FBX format/bridge_center_stone.fbx - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 9edbc4369c3e9d24dba8a1689d2bf7be' -> (Import Result ID: '72b8353061128e02ef05dabf9668f880') in 0.060 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ae2454b64f8747eaeeff4a6355a4abbe DependenciesID=ddd86ca7e262254de459a61d405bbc0a StaticDependenciesID=7e2639218bed2c08b87398a04939f088 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T14:02:43.7629633Z
+  Time since last request: 0.0056431 seconds.
+  importAddress: GUID: e6c0ce5e6e6b0f643ace20dc0139ea9b - Path: Assets/Models/Naturaleza/Models/FBX format/cliff_block_stone.fbx - Importer: PreviewImporter
+Importing 'GUID: e6c0ce5e6e6b0f643ace20dc0139ea9b - Path: Assets/Models/Naturaleza/Models/FBX format/cliff_block_stone.fbx - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: e6c0ce5e6e6b0f643ace20dc0139ea9b' -> (Import Result ID: 'df73e817b8a0433ece29e6450017c809') in 0.069 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=06a026f4f4ff5685698ad58403acd813 DependenciesID=2dc0cf8e58925251b65e07d82a30e8e6 StaticDependenciesID=0f16bfe5d9eaece11138d525e4700de6 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T14:02:43.863123Z
+  Time since last request: 0.0040017 seconds.
+  importAddress: GUID: c21074f4442c49e47b918e90af544bf5 - Path: Assets/Models/Naturaleza/Models/FBX format/bridge_center_wood.fbx - Importer: PreviewImporter
+Importing 'GUID: c21074f4442c49e47b918e90af544bf5 - Path: Assets/Models/Naturaleza/Models/FBX format/bridge_center_wood.fbx - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: c21074f4442c49e47b918e90af544bf5' -> (Import Result ID: 'd55cdd2307a19187ce874850030c48ee') in 0.080 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=74bdd5040868bb119f82d92efb18b9bc DependenciesID=2193413efe13f4bd4c34d489c78f44c9 StaticDependenciesID=1e362ed36336598932fd51af90caf3f6 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 11
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T14:02:44.0053133Z
+  Time since last request: 0.0404254 seconds.
+  importAddress: GUID: 51b195471c3d2fb429d144f8b1c21add - Path: Assets/Models/Naturaleza/Models/FBX format/bridge_side_stone.fbx - Importer: PreviewImporter
+Importing 'GUID: 51b195471c3d2fb429d144f8b1c21add - Path: Assets/Models/Naturaleza/Models/FBX format/bridge_side_stone.fbx - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 51b195471c3d2fb429d144f8b1c21add' -> (Import Result ID: '7924725ae904451df88548d06f8d60ef') in 0.067 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=179c3fd384f56f14bea2037daff2a65a DependenciesID=9cc626708dbefdcd86b6e5c4fb633fc6 StaticDependenciesID=ba9d1462cbc4ac77269393a682e33862 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T14:02:44.1007482Z
+  Time since last request: 0.0047536 seconds.
+  importAddress: GUID: 6e68be2e01989e241bb0f35c91436711 - Path: Assets/Models/Naturaleza/Models/FBX format/bridge_stoneRound.fbx - Importer: PreviewImporter
+Importing 'GUID: 6e68be2e01989e241bb0f35c91436711 - Path: Assets/Models/Naturaleza/Models/FBX format/bridge_stoneRound.fbx - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 6e68be2e01989e241bb0f35c91436711' -> (Import Result ID: '93cd4bee78ea6726d99153aa7551c772') in 0.064 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=aca0f919bb3cee61dd33747554711d9c DependenciesID=145f0b4ebaf7af51bf3d314475e6b2a3 StaticDependenciesID=6aa702eee5bf207123939909bb42d699 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T14:02:44.1893924Z
+  Time since last request: 0.0043619 seconds.
+  importAddress: GUID: 33daf35f645bcff4aa3976c881635ab3 - Path: Assets/Models/Naturaleza/Models/FBX format/campfire_planks.fbx - Importer: PreviewImporter
+Importing 'GUID: 33daf35f645bcff4aa3976c881635ab3 - Path: Assets/Models/Naturaleza/Models/FBX format/campfire_planks.fbx - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 33daf35f645bcff4aa3976c881635ab3' -> (Import Result ID: 'c97b8e8215a4fdaab9ba0e28e0e46faa') in 0.046 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7cda67212baf550487289306d6eb692e DependenciesID=267454980f472d30a262ae3f5956037c StaticDependenciesID=1f0dd1c3f1cf968f3fb4757141d94b9b 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 9
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T14:02:44.2640261Z
+  Time since last request: 0.0034936 seconds.
+  importAddress: GUID: 539e1124169644841a34cd6c5e174e99 - Path: Assets/Models/Naturaleza/Models/DAE format/cliff_blockSlope_stone.dae - Importer: PreviewImporter
+Importing 'GUID: 539e1124169644841a34cd6c5e174e99 - Path: Assets/Models/Naturaleza/Models/DAE format/cliff_blockSlope_stone.dae - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 539e1124169644841a34cd6c5e174e99' -> (Import Result ID: '1aa88f5c1d2f1466518bc35c7d805055') in 0.065 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=859d807c117dfa0095b96a398528cfe1 DependenciesID=98b8b9b8f2f97295d5d0aa284634608f StaticDependenciesID=5f3484a197cfb6ce4c0d43b208f696cf 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 9
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T14:02:44.3592676Z
+  Time since last request: 0.0101124 seconds.
+  importAddress: GUID: 6399cd828ba01104985f7a76811ac557 - Path: Assets/Models/Naturaleza/Models/FBX format/bridge_side_woodRound.fbx - Importer: PreviewImporter
+Importing 'GUID: 6399cd828ba01104985f7a76811ac557 - Path: Assets/Models/Naturaleza/Models/FBX format/bridge_side_woodRound.fbx - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 6399cd828ba01104985f7a76811ac557' -> (Import Result ID: '8159ef3083103f78f9387cfd390dc1ba') in 0.099 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=028d441b00f64611fc5b2133e69fcd91 DependenciesID=a395055c64987890f77d8dab79f87ddd StaticDependenciesID=6a5393fcb0f5f2130d8cbb246d9ddab5 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 12
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T14:02:44.4840667Z
+  Time since last request: 0.0046553 seconds.
+  importAddress: GUID: fac63964d96f3d84aa5864de75fa1bcf - Path: Assets/Models/Naturaleza/Models/DAE format/bridge_center_stone.dae - Importer: PreviewImporter
+Importing 'GUID: fac63964d96f3d84aa5864de75fa1bcf - Path: Assets/Models/Naturaleza/Models/DAE format/bridge_center_stone.dae - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: fac63964d96f3d84aa5864de75fa1bcf' -> (Import Result ID: '15217ea1f2720f007ddc16dbe6ae85ec') in 0.066 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7d6ca5d6cb90a30c5f2aef9bfadd7211 DependenciesID=50927b31d18ee8b894c488ebc7351315 StaticDependenciesID=a266b5836a4cbc08d859186e490d3d23 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 9
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T14:02:44.5803848Z
+  Time since last request: 0.0052055 seconds.
+  importAddress: GUID: 693084bbd10bc964d917daceabce2a76 - Path: Assets/Models/Naturaleza/Models/DAE format/cliff_blockCave_rock.dae - Importer: PreviewImporter
+Importing 'GUID: 693084bbd10bc964d917daceabce2a76 - Path: Assets/Models/Naturaleza/Models/DAE format/cliff_blockCave_rock.dae - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 693084bbd10bc964d917daceabce2a76' -> (Import Result ID: '414508cd82f7a124d2084e60febe5207') in 0.064 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d8782105be3da97f2cf2e48f7c9a1539 DependenciesID=9ed970e3723aec11a121b38158143bc9 StaticDependenciesID=15633b546307beeea1176799fdd2584b 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 9
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T14:02:44.6739706Z
+  Time since last request: 0.0054683 seconds.
+  importAddress: GUID: ee45e75168c07bc499a07b456db82792 - Path: Assets/Models/Naturaleza/Models/FBX format/cliff_blockSlopeWalls_stone.fbx - Importer: PreviewImporter
+Importing 'GUID: ee45e75168c07bc499a07b456db82792 - Path: Assets/Models/Naturaleza/Models/FBX format/cliff_blockSlopeWalls_stone.fbx - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: ee45e75168c07bc499a07b456db82792' -> (Import Result ID: 'aa4f23ce3fe6417b6bbe44b6200851e5') in 0.074 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9ff74b8f76bd2808dd737bc2575cf2b0 DependenciesID=aa241bf7a89aee7782686529261971ee StaticDependenciesID=33d25f3b52ab3e10a5edcf569eb28081 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T14:02:44.7764732Z
+  Time since last request: 0.0063634 seconds.
+  importAddress: GUID: b987caaef4c363c458b4a315ab65d56f - Path: Assets/Models/Naturaleza/Models/FBX format/campfire_stones.fbx - Importer: PreviewImporter
+Importing 'GUID: b987caaef4c363c458b4a315ab65d56f - Path: Assets/Models/Naturaleza/Models/FBX format/campfire_stones.fbx - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: b987caaef4c363c458b4a315ab65d56f' -> (Import Result ID: '71489f1e4563f7c10506a68e4138634d') in 0.058 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=061d8e06b00de4a5a09f29c258e4975e DependenciesID=1c9579d90ec9f144041a28a35d0996dc StaticDependenciesID=6cfdf97119db2c22411cab8881113c15 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 9
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T14:02:44.8634143Z
+  Time since last request: 0.0052044 seconds.
+  importAddress: GUID: 2a7fff46128db89409bb0063d5acabd8 - Path: Assets/Models/Naturaleza/Models/FBX format/cactus_tall.fbx - Importer: PreviewImporter
+Importing 'GUID: 2a7fff46128db89409bb0063d5acabd8 - Path: Assets/Models/Naturaleza/Models/FBX format/cactus_tall.fbx - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 2a7fff46128db89409bb0063d5acabd8' -> (Import Result ID: '948fc7a0835dc078d7f0203107cbde49') in 0.047 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e9f2c96cc0dd9210e50083fc1447a24d DependenciesID=8e137e76b52a5f839e57ab33d96bc30c StaticDependenciesID=a435fd301d61a8a411b427296aa34cab 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 9
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T14:02:44.9362148Z
+  Time since last request: 0.0052452 seconds.
+  importAddress: GUID: fa1a6694094acbc438db871f6382162e - Path: Assets/Models/Naturaleza/Models/FBX format/bridge_stoneRoundNarrow.fbx - Importer: PreviewImporter
+Importing 'GUID: fa1a6694094acbc438db871f6382162e - Path: Assets/Models/Naturaleza/Models/FBX format/bridge_stoneRoundNarrow.fbx - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: fa1a6694094acbc438db871f6382162e' -> (Import Result ID: '7b7cc367f30d2d022dbc79a919aa267b') in 0.081 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=edc7be1ff2ef4b93bab18d5fbbee9e48 DependenciesID=2c321a6faa9a14e46bce6fef5079212d StaticDependenciesID=408bbf35677824b6de3038a6ca281378 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T14:02:45.0537862Z
+  Time since last request: 0.0139959 seconds.
+  importAddress: GUID: f762d0dd8bb9f4f4f81ecadc49dec668 - Path: Assets/Models/Naturaleza/Models/FBX format/cliff_blockQuarter_stone.fbx - Importer: PreviewImporter
+Importing 'GUID: f762d0dd8bb9f4f4f81ecadc49dec668 - Path: Assets/Models/Naturaleza/Models/FBX format/cliff_blockQuarter_stone.fbx - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f762d0dd8bb9f4f4f81ecadc49dec668' -> (Import Result ID: '8f66cfa5a779537c531733f21d410fc9') in 0.088 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b52ce40b1bc1ff9a5f25e19e890cedd7 DependenciesID=8d678fc3530245c5189cd009afce878e StaticDependenciesID=f943a5c9bae9bc0a618ef40da02071f5 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T14:02:45.1758476Z
+  Time since last request: 0.0047472 seconds.
+  importAddress: GUID: 0829386157bd13d42b06a871b7b6c68c - Path: Assets/Models/Naturaleza/Models/FBX format - Importer: PreviewImporter
+Importing 'GUID: 0829386157bd13d42b06a871b7b6c68c - Path: Assets/Models/Naturaleza/Models/FBX format - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 0829386157bd13d42b06a871b7b6c68c' -> (Import Result ID: '32090a80c787cbfe8edda8e1cfb5a98e') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5d3bfc283af47ad01f244cf170955268 DependenciesID=6f51d3faecf470a2ddae4f13466ebf53 StaticDependenciesID=b453066d1926cbd5dd9078fbcd467a0a 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T14:02:45.2010624Z
+  Time since last request: 0.005797 seconds.
+  importAddress: GUID: 7227def7c92da0f478f3c36170e3eed1 - Path: Assets/Models/Naturaleza/Models/FBX format/cliff_blockSlopeWalls_rock.fbx - Importer: PreviewImporter
+Importing 'GUID: 7227def7c92da0f478f3c36170e3eed1 - Path: Assets/Models/Naturaleza/Models/FBX format/cliff_blockSlopeWalls_rock.fbx - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 7227def7c92da0f478f3c36170e3eed1' -> (Import Result ID: '738aeaf798b8b8ed4a53d9300a292b66') in 0.063 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=16b46530833415809a14aba776914b5d DependenciesID=39d28d172b6487758350db4a5a584fdc StaticDependenciesID=cbc695918d746b680fa26394aa5f6bce 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T14:02:45.2909302Z
+  Time since last request: 0.0070316 seconds.
+  importAddress: GUID: c2f70f410db6ca4438071e456582018e - Path: Assets/Models/Naturaleza/Models/FBX format/bridge_side_stoneRound.fbx - Importer: PreviewImporter
+Importing 'GUID: c2f70f410db6ca4438071e456582018e - Path: Assets/Models/Naturaleza/Models/FBX format/bridge_side_stoneRound.fbx - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: c2f70f410db6ca4438071e456582018e' -> (Import Result ID: 'a12da7d72204c7c5eb0cdbd269d7a46e') in 0.059 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f36466174752fa2c6c5f74ff9ed6eab3 DependenciesID=2f92a2ff0b66da294538098a56706e0a StaticDependenciesID=e0e65b496cb17b8a5cfd017f29df8a74 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T14:02:45.3802221Z
+  Time since last request: 0.0044997 seconds.
+  importAddress: GUID: c730c1f0bcf77814e92fbf877a646651 - Path: Assets/Models/Naturaleza/Models/FBX format/bridge_side_wood.fbx - Importer: PreviewImporter
+Importing 'GUID: c730c1f0bcf77814e92fbf877a646651 - Path: Assets/Models/Naturaleza/Models/FBX format/bridge_side_wood.fbx - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: c730c1f0bcf77814e92fbf877a646651' -> (Import Result ID: 'fc2967848b0ed5cfec3c8b07be8b1469') in 0.173 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e0eed5440df4af32e49b59d9ba408172 DependenciesID=8bdb39aca2a2dbaf584f6c262091c189 StaticDependenciesID=1da562ae8ea214332ab568ec65d1c17d 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 11
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AcceleratorClientConnectionCallback - disconnected - :0
+AssetImportWorker is now disconnected from the server
+Process exiting
+[ExitDontLaunchBugReporter] Exiting without the bug reporter. Application will exit with return code 0
