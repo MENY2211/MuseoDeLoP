@@ -1,0 +1,311 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.6/respin/6000.6.0f1-fa21a270ab12' branch; Version is '6000.6.0f1 (f7f8ed4d1e24) revision 16251117'; Using compiler version '194234433'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26300) CoreSingleLanguage' Language: 'es' Physical Memory: 7955 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-kegui" at "2026-12-08T14:29:49.0541514Z"
+Date: 2026-12-08T14:29:49Z
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 10936, path: "C:/Program Files/WindowsApps/UnityTechnologies.UnityHub_4.0.2.65535_x64__2vrhnee42bhxm/app/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.19.0+4cc3dda
+  Session Id:              a14fc7898e2c419abf3879d7c0a68954
+  Correlation Id:          cc097c0fcc476ae6e7012e9f0ddffed7
+  External correlation Id: 2788184300477269993
+  Machine Id:              fQoB40/ISFpbQUqb98UjK+cOy8E=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-kegui" (connect: 0.00s, validation: 0.01s, handshake: 0.16s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-kegui-notifications" at "2026-12-08T14:29:49.2156575Z"
+[Licensing::Module] Licensing Background thread has ended after 0.16s
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.6.0f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorkerHW7
+-projectPath
+C:/Users/kegui/OneDrive/Documentos/MuseoP/MuseoDeLoP
+-logFile
+Logs/AssetImportWorkerHW7.log
+-srvPort
+64566
+-parentPid
+15520
+-analyticsCloudUserId
+4674265490767
+-analyticsLocalProjectId
+2944b332d6638ee4d92a019fc4288717
+-editorAnalyticsEnabled
+1
+-cbmEditorLicense
+1589715d868c5782b7c8c122d15e02b75b811cb7
+-cbmMachineId
+fQoB40/ISFpbQUqb98UjK+cOy8E=
+-licensingIpc
+LicenseClient-kegui
+-noDiagnosticSwitchPersistentStore
+-job-worker-count
+5
+-background-job-worker-count
+8
+-asset-garbage-collectors
+1
+-force-d3d12
+-name
+AssetImport
+Successfully changed project path to: C:/Users/kegui/OneDrive/Documentos/MuseoP/MuseoDeLoP
+C:/Users/kegui/OneDrive/Documentos/MuseoP/MuseoDeLoP
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Player connection [25392]  Target information:
+
+Player connection [25392]  * "[IP] 192.168.1.74 [Port] 0 [Flags] 2 [Guid] 2706105248 [EditorId] 2706105248 [Version] 1048832 [Id] WindowsEditor(7,AZMO) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [25392] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [25392] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 5
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Library Redirect Path: Library/
+Initialising UDS system complete:
+  - System type: Client
+  - Resource namespace: 698da3a5f8eadf6dc5c848710cc0beb5
+  - Shared memory size: 2150629376
+  - Command buffer id: 1052576
+  - Command buffer size: 8192
+  - Hashmap size: 4194304
+  - Service connected: true
+  - Service working directory: Library/DataStore/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Refreshing native plugins compatible for Editor in 43.27 ms, found 4 plugins.
+Initialize engine version: 6000.6.0f1 (f7f8ed4d1e24)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=1048576, entitiesPerBlock=256, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.6.0f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/kegui/OneDrive/Documentos/MuseoP/MuseoDeLoP/Assets
+Forcing GfxDevice: Direct3D 12
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.1]
+    Renderer:        NVIDIA GeForce GTX 1650 (ID=0x1f9d)
+    Vendor:          NVIDIA
+    VRAM:            3935 MB
+    App VRAM Budget: 3344 MB
+    Driver:          32.0.16.1062
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.6.0f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.6.0f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.6.0f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.6.0f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56228
+CodeReloadManager initialized
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.0f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.004241 seconds.
+Native extension for WindowsStandalone target not found
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.667 seconds
+Domain Reload Profiling: 2872ms
+	BeginReloadAssembly (295ms)
+		CreateAndSetChildDomain (4ms)
+	RebuildCommonClasses (10ms)
+	RebuildNativeTypeToScriptingClass (32ms)
+	initialDomainReloadingComplete (170ms)
+	LoadAllAssembliesAndSetupDomain (696ms)
+		LoadAssemblies (280ms)
+		TypeCache.Refresh (472ms)
+			TypeCache.ScanAssembly (436ms)
+		AnalyzeDomain (2ms)
+	FinalizeReload (1669ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (4ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			BeforeProcessingInitializeOnLoad (262ms)
+			ProcessInitializeOnLoadAttributes (209ms)
+			ProcessInitializeOnLoadMethodAttributes (898ms)
+Initializing Unity extensions:
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 4674265490767-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Begin MonoManager ReloadAssembly
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 17.95 ms, found 4 plugins.
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+Refreshing native plugins compatible for Editor in 5.57 ms, found 4 plugins.
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.391 seconds
+Domain Reload Profiling: 3476ms
+	BeginReloadAssembly (401ms)
+		DisableScriptedObjects (17ms)
+		CreateAndSetChildDomain (54ms)
+	RebuildCommonClasses (23ms)
+	RebuildNativeTypeToScriptingClass (41ms)
+	initialDomainReloadingComplete (132ms)
+	LoadAllAssembliesAndSetupDomain (1488ms)
+		LoadAssemblies (890ms)
+		TypeCache.Refresh (348ms)
+			TypeCache.ScanAssembly (311ms)
+		AnalyzeDomain (183ms)
+			BuildScriptInfoCaches (167ms)
+			ResolveRequiredComponents (11ms)
+	FinalizeReload (1392ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (4ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			BeforeProcessingInitializeOnLoad (177ms)
+			ProcessInitializeOnLoadAttributes (468ms)
+			ProcessInitializeOnLoadMethodAttributes (186ms)
+			AfterProcessingInitializeOnLoad (17ms)
+			EditorAssembliesLoaded (3ms)
+		AwakeInstancesAfterBackupRestoration (13ms)
+AcceleratorClientConnectionCallback - disconnected - :0
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.08 seconds
+Refreshing native plugins compatible for Editor in 7.58 ms, found 4 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6899 unused Assets / (7.1 MB). Loaded Objects now: 7841.
+Memory consumption went from 349.4 MB to 342.3 MB.
+Total: 20.038800 ms (FindLiveObjects: 3.222500 ms CreateObjectMapping: 1.559100 ms MarkObjects: 10.497100 ms  DeleteObjects: 4.211700 ms)
+
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T14:31:27.5031631Z
+  Time since last request: 28042.11540619999869 seconds.
+  importAddress: GUID: 41c5d02a39e982e44aab21efdaaa0a6c - Path: Assets/Models/Naturaleza/FBX (Unity)/RockPath_Square_Thin.fbx - Importer: PreviewImporter
+Importing 'GUID: 41c5d02a39e982e44aab21efdaaa0a6c - Path: Assets/Models/Naturaleza/FBX (Unity)/RockPath_Square_Thin.fbx - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 41c5d02a39e982e44aab21efdaaa0a6c' -> (Import Result ID: 'a0e09ed3f2bba35150ad031f5df4b9d6') in 1.478 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f6dad7f50421bd9c675c8f96266e9eaf DependenciesID=69dc51ac3976008c0b12c2ed37320622 StaticDependenciesID=21c3d0a7de70bdcefc73a231b25f3f6b 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 11
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T14:31:30.3220043Z
+  Time since last request: 1.2569022 seconds.
+  importAddress: GUID: f54ae05b03f4c3e4fbdf524e7d799de9 - Path: Assets/Models/Naturaleza/FBX (Unity)/Plant_1_Big.fbx - Importer: PreviewImporter
+Importing 'GUID: f54ae05b03f4c3e4fbdf524e7d799de9 - Path: Assets/Models/Naturaleza/FBX (Unity)/Plant_1_Big.fbx - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f54ae05b03f4c3e4fbdf524e7d799de9' -> (Import Result ID: 'fcbb1cf750dacb59fcc433925ff6eff8') in 0.103 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c134ac69166947613a865384ecd4dba2 DependenciesID=16a4aa16819e4d5f0dbb33327cf6e3a8 StaticDependenciesID=b1ccd176dd6b31167cdd1880fbaa7ef1 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T14:31:30.4629087Z
+  Time since last request: 0.0087129 seconds.
+  importAddress: GUID: a0cc593281829f842baec8b0aaf9a147 - Path: Assets/Models/Naturaleza/FBX (Unity)/Rock_Medium_3.fbx - Importer: PreviewImporter
+Importing 'GUID: a0cc593281829f842baec8b0aaf9a147 - Path: Assets/Models/Naturaleza/FBX (Unity)/Rock_Medium_3.fbx - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: a0cc593281829f842baec8b0aaf9a147' -> (Import Result ID: 'ffd7ccb9727ceb19d84de8a5a2bdafdc') in 0.065 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0cff4f967963903f65ca3e52d3702099 DependenciesID=2b61521d08b70ab049e66b6693f69aee StaticDependenciesID=91b840725c8f4e6bd613b81af9667245 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T14:31:30.5550814Z
+  Time since last request: 0.0046637 seconds.
+  importAddress: GUID: 19eb22435d5df9548b71253650371140 - Path: Assets/Models/Naturaleza/FBX (Unity)/RockPath_Round_Wide.fbx - Importer: PreviewImporter
+Importing 'GUID: 19eb22435d5df9548b71253650371140 - Path: Assets/Models/Naturaleza/FBX (Unity)/RockPath_Round_Wide.fbx - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 19eb22435d5df9548b71253650371140' -> (Import Result ID: 'da557f9b196b9c150c244e62e1002a60') in 0.056 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8fd7d994d1b356e41a0e10ba8d6138e8 DependenciesID=50d8ef89bf47cbb05a1cfbf3e184d55a StaticDependenciesID=3c4609aeb18de0f4cb3b53248a195261 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T14:31:30.6343524Z
+  Time since last request: 0.0049957 seconds.
+  importAddress: GUID: 2ed4393aabc425f479795a70bb894e01 - Path: Assets/Models/Naturaleza/FBX (Unity)/RockPath_Round_Thin.fbx - Importer: PreviewImporter
+Importing 'GUID: 2ed4393aabc425f479795a70bb894e01 - Path: Assets/Models/Naturaleza/FBX (Unity)/RockPath_Round_Thin.fbx - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 2ed4393aabc425f479795a70bb894e01' -> (Import Result ID: '5e13c53d85c54e6858f26a7c154d6498') in 0.060 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=219474ae0ca115bbd5677f269648750c DependenciesID=0a59a14605d71c6541130842f09d529e StaticDependenciesID=d0b4a14e078d3b9a33c02443453e1b31 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T14:31:30.7193114Z
+  Time since last request: 0.0057802 seconds.
+  importAddress: GUID: 3326b9bd28cbbfe4b88433f6aea8bff0 - Path: Assets/Models/Naturaleza/FBX (Unity)/Rock_Medium_2.fbx - Importer: PreviewImporter
+Importing 'GUID: 3326b9bd28cbbfe4b88433f6aea8bff0 - Path: Assets/Models/Naturaleza/FBX (Unity)/Rock_Medium_2.fbx - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 3326b9bd28cbbfe4b88433f6aea8bff0' -> (Import Result ID: 'ebd2e3ccc9237a63669efc7fcffc7701') in 0.058 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c5c6cb83f15592a44c74d40e1f209793 DependenciesID=9b48c6ba3f2d4a5263e3d517a499be31 StaticDependenciesID=c0d9569ff488ff6127c29aaedc70b004 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T14:31:30.8082483Z
+  Time since last request: 0.0052356 seconds.
+  importAddress: GUID: c31bb871acb9fe34ab9e0236d8b5974c - Path: Assets/Models/Naturaleza/FBX (Unity)/RockPath_Square_Small_1.fbx - Importer: PreviewImporter
+Importing 'GUID: c31bb871acb9fe34ab9e0236d8b5974c - Path: Assets/Models/Naturaleza/FBX (Unity)/RockPath_Square_Small_1.fbx - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: c31bb871acb9fe34ab9e0236d8b5974c' -> (Import Result ID: 'b673040a73f6294ee9c51a3ad29f9223') in 0.145 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6dbf71fa5e325d3db7a5081c03321933 DependenciesID=e549a24fa054139b7b0e98f8f1db9aac StaticDependenciesID=64d7937c610cfa10730aa15abfd8eb91 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-08T14:31:30.9843239Z
+  Time since last request: 0.0090599 seconds.
+  importAddress: GUID: ea8cdc65daad0f74e8af702ff2d5f76c - Path: Assets/Models/Naturaleza/FBX (Unity)/RockPath_Round_Small_1.fbx - Importer: PreviewImporter
+Importing 'GUID: ea8cdc65daad0f74e8af702ff2d5f76c - Path: Assets/Models/Naturaleza/FBX (Unity)/RockPath_Round_Small_1.fbx - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: ea8cdc65daad0f74e8af702ff2d5f76c' -> (Import Result ID: '53cb09c8310d1f5c14951dd3fcef0ebe') in 0.137 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=df6bb96fc5afbd9be30926ca4a2f9175 DependenciesID=b1df22077a67e61a5675d725187d85be StaticDependenciesID=011051ddd4b4ebb1b03e61f0927d4ddf 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AcceleratorClientConnectionCallback - disconnected - :0
+AssetImportWorker is now disconnected from the server
+Process exiting
+[ExitDontLaunchBugReporter] Exiting without the bug reporter. Application will exit with return code 0
